@@ -37,4 +37,3 @@ jobs:
             sudo kubectl set image deployment/flask-app flask-app=${{ secrets.DOCKER_USERNAME }}/flask-app:latest
             sudo kubectl rollout restart deployment/flask-app
             sudo kubectl rollout status deployment/flask-app
- 
